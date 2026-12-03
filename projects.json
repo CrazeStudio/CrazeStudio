@@ -1,0 +1,25 @@
+[
+  {
+    "name": "CrazeLauncher",
+    "type": "APPLICATION",
+    "status": "Development (Paused)",
+    "description": "A launcher designed to keep CrazeStudio projects organized and easy to access.",
+    "github": "https://github.com/CrazeStudio/CrazeLauncher",
+    "image": "../assets/crazelauncher.png"
+  },
+  {
+    "name": "UltraLowFire",
+    "type": "MINECRAFT RESOURCE PACK",
+    "status": "Active",
+    "description": "A lightweight fire texture pack that reduces visual obstruction for a cleaner gameplay experience.",
+    "image": "../assets/ultralowfire.png",
+    "link": "https://modrinth.com/project/WYu8BNGG"
+  },
+  {
+    "name": "CrazeKeyboard-V2",
+    "type": "APPLICATION",
+    "status": "Paused",
+    "description": "A keyboard-focused project from CrazeStudio.",
+    "github": "https://github.com/CrazeStudio/CrazeKeyboard-V2"
+  }
+]
