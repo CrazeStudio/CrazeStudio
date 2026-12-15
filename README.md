@@ -5,13 +5,21 @@ CrazeStudio is an independent technology and software development studio focused
 
 ### Deploying with Cloudflare Pages
 
-The `wrangler.jsonc` file declares this as a Cloudflare Pages project and sets the static output directory to the repository root. Create a Pages project in Cloudflare and connect it to `CrazeStudio/CrazeStudio`. Use these build settings:
+The `wrangler.jsonc` file configures this project as a static Cloudflare Pages site and sets `pages_build_output_dir` to `.` (the repository root). The site is plain HTML, CSS, and JavaScript; it does not generate a `dist/` directory or require a build step.
+
+Connect `CrazeStudio/CrazeStudio` to Cloudflare Pages and use these settings:
 
 - Production branch: `main`
 - Framework preset: `None`
 - Build command: leave blank
 - Build output directory: `.`
 
-The site is plain HTML, CSS, and JavaScript, so Cloudflare Pages can serve the repository root directly without a build step. Add a custom domain in the Pages project settings if needed; its DNS zone must be managed by Cloudflare.
+If using a custom deploy command instead of Cloudflare's normal Git integration build settings, deploy the repository root:
+
+```bash
+npx wrangler pages deploy . --project-name=crazestudio --branch=main
+```
+
+**Do not use `./dist`** unless a build process is added that actually creates that directory. For a custom domain, add it in the Pages project settings; its DNS zone must be managed by Cloudflare.
 
 ### Thanks For Visiting
