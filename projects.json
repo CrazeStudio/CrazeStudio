@@ -2,7 +2,7 @@
   {
     "name": "CrazeLauncher",
     "type": "APPLICATION",
-    "status": "Development (Paused)",
+    "status": "Active (Test Version Released)",
     "description": "A launcher designed to keep CrazeStudio projects organized and easy to access.",
     "github": "https://github.com/CrazeStudio/CrazeLauncher",
     "image": "../assets/crazelauncher.png"
