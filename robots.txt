@@ -1,4 +1,6 @@
 User-agent: Googlebot
+Allow: /sitemap.xml
+Allow: /robots.txt
 Allow: /
 
 User-agent: *
